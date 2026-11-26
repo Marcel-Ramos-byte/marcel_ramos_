@@ -5,7 +5,7 @@ from urllib.parse import urlsplit, unquote
 import shutil
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = [ROOT / 'index.html', *ROOT.glob('*/**/*.html')]
+PAGES = list(ROOT.rglob('*.html'))
 PAGES = [p for p in PAGES if 'dist' not in p.relative_to(ROOT).parts]
 class References(HTMLParser):
     def __init__(self):
@@ -34,7 +34,7 @@ output = ROOT / 'dist'
 if output.exists():
     shutil.rmtree(output)
 output.mkdir()
-for name in ('index.html', '404.html', '.nojekyll', 'assets', 'caldeira', 'clima', 'alarme_de_incendio'):
+for name in ('index.html', '404.html', 'mapas_mentais', '.nojekyll', 'assets', 'caldeira', 'clima', 'alarme_de_incendio'):
     source = ROOT / name
     if source.is_dir():
         shutil.copytree(source, output / name)

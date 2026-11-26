@@ -6,6 +6,7 @@ Portal estático de ferramentas, pronto para hospedagem em GitHub Pages ou qualq
 - `caldeira/`: simulador THERMO, com menu recolhível.
 - `alarme_de_incendio/`: laboratório de detecção, com menu recolhível. O endereço antigo `laboratorio_simplex_compacto.html` continua disponível.
 - `clima/`: previsão meteorológica; catálogo local em `dados/municipios.json`.
+- `mapas_mentais/`: MindFlow, criador de mapas mentais interativo, acessível pelo painel de ferramentas. Usa internet para carregar Tailwind CSS, fontes e ícones.
 - `assets/css/navigation.css`: estilos isolados da navegação compartilhada.
 - `scripts/build.py`: valida links locais e gera `dist/` apenas com arquivos públicos.
 
