@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 SOURCES = [
+    ('Daily Launch', 'Lançamentos e tecnologia', 'https://dailylaunch.org/rss.xml'),
     ('PortSwigger', 'Pesquisa e exploração', 'https://portswigger.net/research/rss'),
     ('Project Zero', 'Pesquisa e exploração', 'https://googleprojectzero.blogspot.com/feeds/posts/default'),
     ('Trail of Bits', 'Segurança de software', 'https://blog.trailofbits.com/feed/'),
