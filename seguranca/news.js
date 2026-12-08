@@ -13,8 +13,9 @@ function render(){
  }
  $('status').textContent=found.length+' publicações. '+note;
 }
-for(const id of ['query','source','category'])$(id).addEventListener('input',render);
+$('filters').addEventListener('submit',e=>{e.preventDefault();render();});
+for(const id of ['source','category'])$(id).addEventListener('change',render);
 fetch('news.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{
  items=d.items;note=(d.updated?'Atualizado: '+new Date(d.updated).toLocaleString('pt-BR')+'. ':'')+(d.failed.length?'Fontes indisponíveis: '+d.failed.join(', ')+'.':'');
- for(const field of ['source','category'])for(const v of [...new Set(items.map(x=>x[field]))].sort()){const o=document.createElement('option');o.value=v;o.textContent=v;$(field).append(o);}render();
+ render();
 }).catch(()=>{$('status').textContent='Não foi possível carregar as publicações.'});
