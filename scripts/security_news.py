@@ -78,7 +78,10 @@ def main():
     undated = archive / 'undated.json'
     undated.parent.mkdir(parents=True, exist_ok=True)
     undated.write_text(json.dumps([x for x in items.values() if x['day']=='sem-data'], ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
-    out = root / 'dist' / 'seguranca' / 'news.json'
+    out = root / 'seguranca' / 'news.json'
     out.write_text(json.dumps(dict(updated=datetime.now(timezone.utc).isoformat(), failed=failed, items=sorted(items.values(), key=lambda x:x['date'], reverse=True)), ensure_ascii=False), encoding='utf-8')
+    print(f'Indexed {len(items)} publications across {len(groups)} dates')
+    if not items:
+        raise RuntimeError('Empty publication index; refusing to deploy')
 if __name__ == '__main__':
     main()
