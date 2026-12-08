@@ -1,0 +1,11 @@
+[
+  {
+    "title": "More Critical Bugs in Adobe Experience Manager: Pre-Auth RCE",
+    "url": "https://www.slcyber.io/research/more-critical-bugs-in-adobe-experience-manager-pre-auth-rce",
+    "summary": "Chaining an unauthenticated bulk import, an in-band XXE, leaked IMS credentials and Groovy execution into full pre-auth RCE on Adobe Experience Manager Cloud.",
+    "date": "2026-10-15T06:14:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-10-15"
+  }
+]

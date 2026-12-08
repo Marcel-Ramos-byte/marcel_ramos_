@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Package managers have an integrity problem",
+    "url": "https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/",
+    "summary": "I tested 25 of the most popular package managers to check whether they detect a compromised package repository injecting malicious code into legitimate packages. This code integrity problem could be solved using cryptographic hashes or signatures, but many package managers are still vulnerable to this threat. Of the 25 package managers reviewed 1 ,",
+    "date": "2026-10-14T11:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-10-14"
+  }
+]

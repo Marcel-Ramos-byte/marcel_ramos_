@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Novel SSRF Technique Involving HTTP Redirect Loops",
+    "url": "https://www.slcyber.io/research/novel-ssrf-technique-involving-http-redirect-loops",
+    "summary": "Blind Server-Side Request Forgery bugs are tricky to exploit, and obtaining the full HTTP response is one of the primary goals with any SSRF vulnerability.",
+    "date": "2025-06-23T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-06-22"
+  }
+]

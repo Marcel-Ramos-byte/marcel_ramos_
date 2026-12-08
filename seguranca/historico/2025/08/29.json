@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Path Traversal in Omnissa Workspace ONE UEM",
+    "url": "https://www.slcyber.io/research/secondary-context-path-traversal-in-omnissa-workspace-one-uem",
+    "summary": "Assetnote discovers a secondary context path traversal vulnerability in Omnissa Workspace ONE UEM enabling access to restricted application areas.",
+    "date": "2025-08-30T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-08-29"
+  }
+]

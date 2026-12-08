@@ -1,0 +1,20 @@
+[
+  {
+    "title": "What's in a tag name? JavaScript, apparently",
+    "url": "https://portswigger.net/research/whats-in-a-tag-name-javascript-apparently",
+    "summary": "I was on my laptop, as I often am when there's rubbish on telly, and found myself wondering what characters are allowed in a tag. I knew they had to begin with \"a-zA-Z\", but what about after that? I t",
+    "date": "2026-08-25T14:24:32+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-08-25"
+  },
+  {
+    "title": "State divergence enables unauthorized access",
+    "url": "https://blog.trailofbits.com/2026/08/25/state-divergence-enables-unauthorized-access/",
+    "summary": "We found and reported a bug in Provenance Blockchain, a public proof-of-stake chain built on Cosmos SDK , that lets any user grant themselves admin control over marker accounts without holding a single token. Provenance covers a range of financial services, including on-chain tokenized loans, private equity tokens, bridged assets, and asset registr",
+    "date": "2026-08-25T11:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-08-25"
+  }
+]

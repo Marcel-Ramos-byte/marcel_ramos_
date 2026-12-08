@@ -1,0 +1,20 @@
+[
+  {
+    "title": "SAML: A fractal of bad design",
+    "url": "https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/",
+    "summary": "Born out of academia and raised in corporate IT departments, the Security Assertion Markup Language (SAML) authentication protocol continues to be a staple in these organizations. However, it’s time for it to retire. With the rise of software-as-a-service (SaaS) companies in the late aughts, IT departments needed a way for users to authenticate to ",
+    "date": "2026-09-21T11:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-09-21"
+  },
+  {
+    "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
+    "url": "https://projectzero.google/2026/09/windows-dangling-com.html",
+    "summary": "This short blog post is about abusing a privilege escalation bug that Microsoft recently fixed in Windows, CVE-2026-66804, that I and 14 others reported. This issue is an incomplete fix for CVE-2026-50343, a bug dubbed “Dark Elevator” by Calif. The root cause of the bug was a dangling COM object registration for the CrossDevice COM object with the ",
+    "date": "2026-09-21T07:00:00+00:00",
+    "source": "Project Zero",
+    "category": "Pesquisa e exploração",
+    "day": "2026-09-21"
+  }
+]

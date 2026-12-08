@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Backporting security fixes at scale with Codex",
+    "url": "https://blog.trailofbits.com/2026/11/02/backporting-security-fixes-at-scale-with-codex/",
+    "summary": "Stable Linux releases lack existing security fixes because backporting them is time-consuming and often thankless work. We’re using Codex to reduce the backporting process time from days to hours per fix, empowering human patch reviewers to rapidly submit fixes for critical software like Ubuntu Long Term Support, Fedora, and the Linux kernel. By Oc",
+    "date": "2026-11-02T12:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-11-02"
+  }
+]

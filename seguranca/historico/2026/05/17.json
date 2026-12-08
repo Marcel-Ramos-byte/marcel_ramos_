@@ -1,0 +1,11 @@
+[
+  {
+    "title": "cPanel Pre-Auth File Read as Root: CVE-2026-29205",
+    "url": "https://www.slcyber.io/research/new-age-of-collisions-reading-arbitrary-files-pre-auth-as-root-in-cpanel-cve-2026-29205",
+    "summary": "Assetnote discovers a pre-auth arbitrary file read as root in cPanel via a hash collision authentication bypass — CVE-2026-29205.",
+    "date": "2026-05-18T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-05-17"
+  }
+]

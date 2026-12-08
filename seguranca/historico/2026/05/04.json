@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Salesforce Marketing Cloud: Arbitrary Email Read via Weak Crypto",
+    "url": "https://www.slcyber.io/research/ghosts-of-encryption-past-salesforce-exacttarget",
+    "summary": "Assetnote discovers a vulnerability in Salesforce Marketing Cloud allowing arbitrary email reads by exploiting weak legacy cryptographic primitives.",
+    "date": "2026-05-05T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-05-04"
+  }
+]

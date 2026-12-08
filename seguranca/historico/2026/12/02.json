@@ -1,0 +1,11 @@
+[
+  {
+    "title": "HyperText Mischief Language",
+    "url": "https://portswigger.net/research/hypertext-mischief-language",
+    "summary": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflow HTML entities until a sanitizer falls",
+    "date": "2026-12-02T14:30:00+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-12-02"
+  }
+]

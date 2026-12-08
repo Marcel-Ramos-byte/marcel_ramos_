@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Magento PolyShell: Unauthenticated File Upload to RCE (APSB25-94)",
+    "url": "https://www.slcyber.io/research/magento-polyshell-unauthenticated-file-upload-to-rce-in-magento-apsb25-94",
+    "summary": "Assetnote details Magento PolyShell — an unauthenticated file upload to RCE vulnerability in Magento patched in APSB25-94.",
+    "date": "2026-03-26T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-03-25"
+  }
+]

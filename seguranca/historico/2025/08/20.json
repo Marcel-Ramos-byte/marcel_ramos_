@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Kali Vagrant Rebuilt: Out With Packer, In With DebOS",
+    "url": "https://www.kali.org/blog/kali-vagrant-rebuilt/",
+    "summary": "Vagrant files, *.box , are pre-configured Virtual Machines (VM) VM images, which when imported into HashiCorp’s Vagrant, allow for VMs to be interacted with via the command line. You create, start, interact, stop, destroy VMs all without leaving the terminal. Think containers (Docker/Podman), but for VMs. Previously we have been using HashiCorp’s P",
+    "date": "2025-08-21T00:00:00+00:00",
+    "source": "Kali Linux",
+    "category": "Ferramentas de pentest",
+    "day": "2025-08-20"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Drag and Pwnd: Leverage ASCII characters to exploit VS Code",
+    "url": "https://portswigger.net/research/drag-and-pwnd-leverage-ascii-characters-to-exploit-vs-code",
+    "summary": "Control characters like SOH, STX, EOT and ETX were never meant to run your code - but in the world of modern terminal emulators, they sometimes do. In this post, I'll dive into the forgotten mechanics",
+    "date": "2025-04-30T12:37:11+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2025-04-30"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Next.js RSC RCE Detection: CVE-2025-55182 & CVE-2025-66478",
+    "url": "https://www.slcyber.io/research/high-fidelity-detection-mechanism-for-rsc-next-js-rce-cve-2025-55182-cve-2025-66478",
+    "summary": "Assetnote develops a high-fidelity detection mechanism for the Next.js RSC RCE vulnerability chain — CVE-2025-55182 and CVE-2025-66478.",
+    "date": "2025-12-04T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-12-03"
+  }
+]

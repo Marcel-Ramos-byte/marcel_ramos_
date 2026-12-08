@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Oh Look, The Foot Gun Went Off Again (Citrix NetScaler PreAuth Command Injection CVE-2026-88771)",
+    "url": "https://labs.watchtowr.com/oh-look-the-foot-gun-went-off-again-citrix-netscaler-preauth-command-injection-cve-2026-88771/",
+    "summary": "God damn it, we're back in the room again. Yes, that sound in your ears is screaming. The footgun has gone off again, shockingly, and we are yet again dealing with a situation where the entire world apparently knew about Citrix NetScaler CVEs before Citrix had woken up",
+    "date": "2026-09-28T10:55:54+00:00",
+    "source": "watchTowr Labs",
+    "category": "Pesquisa e exploração",
+    "day": "2026-09-28"
+  }
+]

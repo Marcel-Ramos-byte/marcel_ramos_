@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Drupal Core Anonymous SQL Injection: CVE-2026-9082",
+    "url": "https://www.slcyber.io/research/keys-to-the-kingdom-anonymous-sql-injection-in-drupal-core-cve-2026-9082",
+    "summary": "Assetnote discovers an anonymous SQL injection vulnerability in Drupal Core exposing the full database without authentication — CVE-2026-9082.",
+    "date": "2026-05-21T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-05-20"
+  }
+]

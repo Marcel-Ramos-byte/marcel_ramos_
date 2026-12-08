@@ -1,0 +1,11 @@
+[
+  {
+    "title": "wp2shell: Pre Authentication RCE in WordPress Core",
+    "url": "https://www.slcyber.io/research/wp2shell-pre-authentication-rce-in-wordpress-core",
+    "summary": "Critical issue discovered in WordPress Core affecting the majority of WordPress-built sites. A pre-authentication Remote Code Execution (RCE) that can be used by attackers to run malicious code to steal data or seize control without requiring login details.",
+    "date": "2026-07-17T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-07-16"
+  }
+]

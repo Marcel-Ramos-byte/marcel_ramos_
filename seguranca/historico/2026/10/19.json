@@ -1,0 +1,11 @@
+[
+  {
+    "title": "How practical is 100k requests per second? Introducing h3fuzz",
+    "url": "https://www.slcyber.io/research/how-practical-is-100k-requests-per-second-introducing-h3fuzz",
+    "summary": "Can HTTP/3 really give you 100k requests per second for content discovery? We tested it in a fork of ffuf and are releasing h3fuzz, a web UI for fuzzing.",
+    "date": "2026-10-19T23:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-10-19"
+  }
+]

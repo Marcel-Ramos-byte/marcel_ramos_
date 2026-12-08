@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Introducing HTTP Anomaly Rank",
+    "url": "https://portswigger.net/research/introducing-http-anomaly-rank",
+    "summary": "HTTP Anomaly Rank If you've ever used Burp Intruder or Turbo Intruder, you'll be familiar with the ritual of manually digging through thousands of responses by repeatedly sorting the table via length,",
+    "date": "2025-11-11T14:41:53+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2025-11-11"
+  }
+]

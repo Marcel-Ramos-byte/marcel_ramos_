@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Concealing payloads in URL credentials",
+    "url": "https://portswigger.net/research/concealing-payloads-in-url-credentials",
+    "summary": "Last year Johan Carlsson discovered you could conceal payloads inside the credentials part of the URL . This was fascinating to me especially because the payload is not actually visible in the URL in",
+    "date": "2024-10-23T12:59:05+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2024-10-23"
+  }
+]

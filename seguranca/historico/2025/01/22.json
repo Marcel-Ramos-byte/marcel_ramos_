@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Stealing HttpOnly cookies with the cookie sandwich technique",
+    "url": "https://portswigger.net/research/stealing-httponly-cookies-with-the-cookie-sandwich-technique",
+    "summary": "In this post, I will introduce the \"cookie sandwich\" technique which lets you bypass the HttpOnly flag on certain servers. This research follows on from Bypassing WAFs with the phantom $Version cookie",
+    "date": "2025-01-22T14:45:11+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2025-01-22"
+  }
+]

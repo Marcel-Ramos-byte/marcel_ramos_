@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Novel SQL Injection in PDO Prepared Statements",
+    "url": "https://www.slcyber.io/research/a-novel-technique-for-sql-injection-in-pdos-prepared-statements",
+    "summary": "Assetnote details a novel SQL injection technique in PHP PDO prepared statements, exploitable under specific conditions including Postgres backends.",
+    "date": "2025-07-21T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-07-20"
+  }
+]

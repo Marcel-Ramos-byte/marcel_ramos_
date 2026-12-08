@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Achieving the impossible: XSS in innerHTML without equals",
+    "url": "https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals",
+    "summary": "Introduction I'm delighted to introduce Masato Kinugawa as a guest web security researcher on the PortSwigger research channel. Masato is a well known web security expert who has found countless high",
+    "date": "2026-11-18T14:39:45+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-11-18"
+  }
+]

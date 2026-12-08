@@ -1,0 +1,11 @@
+[
+  {
+    "title": "HTTP/1.1 must die: the desync endgame",
+    "url": "https://portswigger.net/research/http1-must-die",
+    "summary": "Abstract Upstream HTTP/1.1 is inherently insecure and regularly exposes millions of websites to hostile takeover. Six years of attempted mitigations have hidden the issue, but failed to fix it. This p",
+    "date": "2025-08-06T22:20:00+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2025-08-06"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Building Windows C# Tools and Payloads from Kali Linux",
+    "url": "https://www.kali.org/blog/windows-csharp-payloads/",
+    "summary": "One of our team members recently took (and passed!) OffSec ’s advanced penetration testing course & exam, PEN-300/OSEP . Whilst it focuses a lot on Microsoft Windows, there were a few extra places where Linux could be used to complete the same task … just quicker! Compiling C# code in Kali In general, what you need for compiling CSharp (C#) code in",
+    "date": "2026-11-04T00:00:00+00:00",
+    "source": "Kali Linux",
+    "category": "Ferramentas de pentest",
+    "day": "2026-11-03"
+  },
+  {
+    "title": "The cryptography behind electronic voting (and why paper ballots are still essential)",
+    "url": "https://blog.trailofbits.com/2026/11/03/the-cryptography-behind-electronic-voting-and-why-paper-ballots-are-still-essential/",
+    "summary": "As millions of Americans vote in today’s U.S. midterms, most will use paper ballots, which are protected by strict chain-of-custody protocols and, in some cases, statistical audits. You may wonder why we still use paper for our elections and voting systems when tasks like banking, tax filing, and document signing have moved away from paper-based le",
+    "date": "2026-11-03T12:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-11-03"
+  }
+]

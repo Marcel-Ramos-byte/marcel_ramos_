@@ -1,0 +1,11 @@
+[
+  {
+    "title": "SAML roulette: the hacker always wins",
+    "url": "https://portswigger.net/research/saml-roulette-the-hacker-always-wins",
+    "summary": "Introduction In this post, we’ll show precisely how to chain round-trip attacks and namespace confusion to achieve unauthenticated admin access on GitLab Enterprise by exploiting the ruby-saml library",
+    "date": "2025-03-18T14:55:43+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2025-03-18"
+  }
+]

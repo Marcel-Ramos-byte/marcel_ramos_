@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Gotta cache 'em all: bending the rules of web cache exploitation",
+    "url": "https://portswigger.net/research/gotta-cache-em-all",
+    "summary": "Through the years, we have seen many attacks exploiting web caches to hijack sensitive information or store malicious payloads. However, as CDNs became more popular, new discrepancies between propriet",
+    "date": "2024-08-08T22:27:46+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2024-08-08"
+  }
+]

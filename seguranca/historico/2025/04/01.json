@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Pre-Auth SQL Injection in Halo ITSM",
+    "url": "https://www.slcyber.io/research/loose-types-sink-ships-pre-authentication-sql-injection-in-halo-itsm",
+    "summary": "Assetnote discovers a pre-authentication SQL injection vulnerability in Halo ITSM, exploitable due to loose type handling in the codebase.",
+    "date": "2025-04-02T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-04-01"
+  }
+]

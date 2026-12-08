@@ -1,0 +1,11 @@
+[
+  {
+    "title": "We recently found ourselves looking into OpenText Directory Services (OTDS). We had seen it present on our customer's attack surface, and it seemed to be an interesting target.",
+    "url": "https://www.slcyber.io/research/almost-impossible-java-deserialization-through-broken-crypto-in-opentext-directory-services",
+    "summary": "Almost Impossible: Java Deserialization Through Broken Crypto in OpenText Directory Services",
+    "date": "2026-02-16T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-02-15"
+  }
+]

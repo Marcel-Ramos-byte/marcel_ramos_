@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Here We Go Again (Citrix NetScaler DTLS Preauth Memory Overflow CVE-2026-88772)",
+    "url": "https://labs.watchtowr.com/here-we-go-again-citrix-netscaler-dtls-preauth-memory-overflow-cve-2026-88772/",
+    "summary": "Part 1 of this week's saga can be found here. This research is a glimpse into the capabilities that power our Preemptive Exposure Management solution, enabling organizations to rapidly react to emerging threats: the watchTowr Platform. What Is A Citrix NetScaler? NetScaler, from Citrix (now under Cloud",
+    "date": "2026-09-29T13:55:35+00:00",
+    "source": "watchTowr Labs",
+    "category": "Pesquisa e exploração",
+    "day": "2026-09-29"
+  }
+]

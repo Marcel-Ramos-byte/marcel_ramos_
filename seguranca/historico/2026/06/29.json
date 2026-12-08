@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Enterprise Tech In, Shell Out (Progress Kemp LoadMaster Uninitialized Heap to Pre-Auth RCE CVE-2026-8037)",
+    "url": "https://labs.watchtowr.com/enterprise-tech-in-shell-out-progress-kemp-loadmaster-uninitialized-heap-to-pre-auth-rce-cve-2026-8037/",
+    "summary": "Welcome back to another watchTowr Labs blog post. This time, we're looking at Progress Kemp LoadMaster, a load balancer that sits at the edge of a lot of enterprise networks. Edge appliances have a habit of becoming the way in rather than the thing keeping people out, and",
+    "date": "2026-06-29T19:24:54+00:00",
+    "source": "watchTowr Labs",
+    "category": "Pesquisa e exploração",
+    "day": "2026-06-29"
+  }
+]

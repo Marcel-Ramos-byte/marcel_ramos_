@@ -1,0 +1,11 @@
+[
+  {
+    "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+    "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+    "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples gets maintained by the mutation process. In case o",
+    "date": "2026-03-05T08:00:00+00:00",
+    "source": "Project Zero",
+    "category": "Pesquisa e exploração",
+    "day": "2026-03-05"
+  }
+]

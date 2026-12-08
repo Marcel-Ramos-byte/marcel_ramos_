@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Kali & LLM: macOS with Claude Desktop & Anthropic Sonnet LLM",
+    "url": "https://www.kali.org/blog/kali-llm-claude-desktop/",
+    "summary": "This post will focus on an alternative method of using Kali Linux, moving beyond direct terminal command execution. Instead, we will leverage a Large Language Model (LLM) to translate “natural language” descriptions of desired actions into technical commands. Achieving this setup requires the integration of three distinct systems: UI: Apple’s macOS",
+    "date": "2026-02-25T00:00:00+00:00",
+    "source": "Kali Linux",
+    "category": "Ferramentas de pentest",
+    "day": "2026-02-24"
+  }
+]

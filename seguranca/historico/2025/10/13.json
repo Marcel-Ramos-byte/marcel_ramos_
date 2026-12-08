@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Critical Adobe AEM Bugs: CVE-2025-54246 to CVE-2025-54252",
+    "url": "https://www.slcyber.io/research/finding-critical-bugs-in-adobe-experience-manager",
+    "summary": "Assetnote provides a deep dive into AEM's internals, modern dispatcher bypasses, and multiple CVEs discovered in the AEM source code.",
+    "date": "2025-10-14T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-10-13"
+  }
+]

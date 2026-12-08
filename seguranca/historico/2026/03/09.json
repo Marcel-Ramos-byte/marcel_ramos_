@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Kali & LLM: Completely local with Ollama & 5ire",
+    "url": "https://www.kali.org/blog/kali-llm-ollama-5ire/",
+    "summary": "We are extending our LLM-driven Kali series, where natural language replaces manual command input. This time however, we are doing everything locally and offline . We are using our own hardware and not relying on any 3rd party services/SaaS. Note: Local LLMs are hardware-hungry. The cost factor here is buying hardware and the running costs. If you ",
+    "date": "2026-03-10T00:00:00+00:00",
+    "source": "Kali Linux",
+    "category": "Ferramentas de pentest",
+    "day": "2026-03-09"
+  }
+]

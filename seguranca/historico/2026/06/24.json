@@ -1,0 +1,11 @@
+[
+  {
+    "title": "CargoWise WebTracker – The Keys Were in the Cargo",
+    "url": "https://www.slcyber.io/research/cargowise-webtracker-the-keys-were-in-the-cargo",
+    "summary": "Searchlight Cyber researchers discover hardcoded symmetric keys in CargoWise WebTracker enabling authentication bypass, org enumeration, document download, XSS, open redirect, SSRF/NTLM hash leakage, and pre-auth RCE via ViewState deserialization.",
+    "date": "2026-06-25T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-06-24"
+  }
+]

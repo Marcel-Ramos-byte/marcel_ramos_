@@ -1,0 +1,389 @@
+[
+  {
+    "title": "Racing past HTTPS-First",
+    "url": "https://portswigger.net/research/racing-past-https-first",
+    "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
+    "date": "2026-12-08T14:28:00+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "A patching playbook built from 500+ merged fixes",
+    "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+    "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playbook using lessons we’ve learned from our work on Patch the Planet, whic",
+    "date": "2026-12-08T12:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+    "url": "https://www.slcyber.io/research/nemesiis",
+    "summary": "Advisory for NemesIIS, a pre-authentication remote code execution vulnerability affecting IIS and ASP.NET Framework that can be exploited with a single HTTP request.",
+    "date": "2026-12-08T10:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#1 Defyallchallenges: A URL on the back of a Microsoft Visual Studio conference T-shirt, a $3 thrift store find, and the domain…",
+    "url": "https://dailylaunch.org/p/defyallchallenges",
+    "summary": "A URL on the back of a Microsoft Visual Studio conference T-shirt, a $3 thrift store find, and the domain…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#2 sculta: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and…",
+    "url": "https://dailylaunch.org/p/sculta",
+    "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#3 FreeHand: Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a…",
+    "url": "https://dailylaunch.org/p/freehand",
+    "summary": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#4 larp: Larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit…",
+    "url": "https://dailylaunch.org/p/larp-2",
+    "summary": "Larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#5 Qwen4 35B A3B: Image text to text model by Qwen",
+    "url": "https://dailylaunch.org/p/qwen4-35b-a3b",
+    "summary": "Image text to text model by Qwen",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#6 Game-Anything: Learn through play, and apply your knowledge in realistic interactive game environments.",
+    "url": "https://dailylaunch.org/p/game-anything",
+    "summary": "Learn through play, and apply your knowledge in realistic interactive game environments.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#7 Qwen4 35B A3B GGUF: Image text to text model by unsloth",
+    "url": "https://dailylaunch.org/p/qwen4-35b-a3b-gguf",
+    "summary": "Image text to text model by unsloth",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#8 Catjam: Low-Poly Version of Helsinki",
+    "url": "https://dailylaunch.org/p/catjam",
+    "summary": "Low-Poly Version of Helsinki",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#9 Unlimited SVG: Image text to text model by baidu",
+    "url": "https://dailylaunch.org/p/unlimited-svg",
+    "summary": "Image text to text model by baidu",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#10 TypeDraw: Imagine carrying a real notebook that opens with whatever you want to see first: a new note, your most…",
+    "url": "https://dailylaunch.org/p/typedraw",
+    "summary": "Imagine carrying a real notebook that opens with whatever you want to see first: a new note, your most…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#11 ROLLIE'S: Choose a camera. Pick a lens. Load a roll.",
+    "url": "https://dailylaunch.org/p/rollie-s",
+    "summary": "Choose a camera. Pick a lens. Load a roll.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#12 Qwen4 35B A3B GSQ RCO GGUF: Qwen4-35B-A3B is a sparse mixture-of-experts model with 35B parameters, 3B of them active per token, plus…",
+    "url": "https://dailylaunch.org/p/qwen4-35b-a3b-gsq-rco-gguf",
+    "summary": "Qwen4-35B-A3B is a sparse mixture-of-experts model with 35B parameters, 3B of them active per token, plus…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#13 Tiny Computers: A museum of tiny computers. Please touch the exhibits.",
+    "url": "https://dailylaunch.org/p/tiny-computers",
+    "summary": "A museum of tiny computers. Please touch the exhibits.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#14 Deck: Deck-Man (formerly referred to as \"duo-man\") is a playful music player that brings the look, feel, and…",
+    "url": "https://dailylaunch.org/p/deck",
+    "summary": "Deck-Man (formerly referred to as \"duo-man\") is a playful music player that brings the look, feel, and…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#15 Ergo: Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows.",
+    "url": "https://dailylaunch.org/p/ergo",
+    "summary": "Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#16 zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is…",
+    "url": "https://dailylaunch.org/p/zword",
+    "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#17 Chromagraph Camera: Replace your phone camera’s default processing with bespoke, curated color and texture rendering designed…",
+    "url": "https://dailylaunch.org/p/chromagraph-camera",
+    "summary": "Replace your phone camera’s default processing with bespoke, curated color and texture rendering designed…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#18 Duo Aquarium: A living aquarium that changes with iPhone Duo.",
+    "url": "https://dailylaunch.org/p/duo-aquarium",
+    "summary": "A living aquarium that changes with iPhone Duo.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#19 meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials…",
+    "url": "https://dailylaunch.org/p/meshmuse",
+    "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#20 Rudolph, Snowman and Santa: Bring a little Christmas magic to your Apple Watch.",
+    "url": "https://dailylaunch.org/p/rudolph-snowman-and-santa",
+    "summary": "Bring a little Christmas magic to your Apple Watch.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#21 Cohere Transcribe 2.0: Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and…",
+    "url": "https://dailylaunch.org/p/cohere-transcribe-2-0",
+    "summary": "Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages, and…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#22 Wheretoretire: Enter your savings, age and the country you live in, and an old-world chart shows where you could retire…",
+    "url": "https://dailylaunch.org/p/wheretoretire",
+    "summary": "Enter your savings, age and the country you live in, and an old-world chart shows where you could retire…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#23 WSM: Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "url": "https://dailylaunch.org/p/wsm",
+    "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#24 pixelcore: An Agent Skill for making pixel art games and animations",
+    "url": "https://dailylaunch.org/p/pixelcore",
+    "summary": "An Agent Skill for making pixel art games and animations",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#25 nedo: Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+    "url": "https://dailylaunch.org/p/nedo",
+    "summary": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#26 ExecOrchestra: ExecOrchestra is a heterogeneous resource orchestration framework for complex tasks.",
+    "url": "https://dailylaunch.org/p/execorchestra",
+    "summary": "ExecOrchestra is a heterogeneous resource orchestration framework for complex tasks.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#27 vphone-windows: Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through…",
+    "url": "https://dailylaunch.org/p/vphone-windows",
+    "summary": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#28 skills: From a local checkout, run npx skills add . in the repo root.",
+    "url": "https://dailylaunch.org/p/skills-4",
+    "summary": "From a local checkout, run npx skills add . in the repo root.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#29 Super C80: SUPER C80 | MPE, Microtonal Tunings, Poly Aftertouch, and VoiceOver for Blind Musicians",
+    "url": "https://dailylaunch.org/p/super-c80",
+    "summary": "SUPER C80 | MPE, Microtonal Tunings, Poly Aftertouch, and VoiceOver for Blind Musicians",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#30 Face Witness: FaceWitness lets you create a face by putting together individual features.",
+    "url": "https://dailylaunch.org/p/face-witness",
+    "summary": "FaceWitness lets you create a face by putting together individual features.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#31 100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "url": "https://dailylaunch.org/p/100x-engineer-skill",
+    "summary": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#32 Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+    "url": "https://dailylaunch.org/p/unlimited-svg-2",
+    "summary": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#33 rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.",
+    "url": "https://dailylaunch.org/p/rust-blender-mcp",
+    "summary": "Blender MCP, in Rust. 20x faster tool calls.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#34 mcpfs: Expose one or more MCP servers as a read-only filesystem.",
+    "url": "https://dailylaunch.org/p/mcpfs",
+    "summary": "Expose one or more MCP servers as a read-only filesystem.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#35 MiniCPM5 15B A2.5B: MiniCPM5-15B-A2.5B is a sparse Mixture-of-Experts (MoE) model in the MiniCPM5 series, designed for…",
+    "url": "https://dailylaunch.org/p/minicpm5-15b-a2-5b",
+    "summary": "MiniCPM5-15B-A2.5B is a sparse Mixture-of-Experts (MoE) model in the MiniCPM5 series, designed for…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#36 formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "url": "https://dailylaunch.org/p/formal-papers",
+    "summary": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#37 tela: Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming,…",
+    "url": "https://dailylaunch.org/p/tela",
+    "summary": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming,…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#38 agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token…",
+    "url": "https://dailylaunch.org/p/agy-fast",
+    "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#39 nvdriver-windows: The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA,…",
+    "url": "https://dailylaunch.org/p/nvdriver-windows",
+    "summary": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA,…",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  },
+  {
+    "title": "#40 Satisfy: Satisfy is a box of eleven tactile toys made for iPhone Duo, where the hinge is the toy.",
+    "url": "https://dailylaunch.org/p/satisfy",
+    "summary": "Satisfy is a box of eleven tactile toys made for iPhone Duo, where the hinge is the toy.",
+    "date": "2026-12-08T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-08"
+  }
+]

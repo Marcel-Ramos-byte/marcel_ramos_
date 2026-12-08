@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Making HTTP header injection critical with one prompt",
+    "url": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
+    "summary": "You can now escalate HTTP header injection to a CRLF-Powered Desync and exploit it to serve random users a redirect to your collaborator, in a single prompt. We’ve just introduced a new scan check for",
+    "date": "2026-11-04T15:12:29+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-11-04"
+  }
+]

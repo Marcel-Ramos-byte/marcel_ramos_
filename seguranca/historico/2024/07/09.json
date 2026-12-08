@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Fickle PDFs: exploiting browser rendering discrepancies",
+    "url": "https://portswigger.net/research/fickle-pdfs-exploiting-browser-rendering-discrepancies",
+    "summary": "Imagine the CEO of a random company receives an email containing a PDF invoice file. In Safari and MacOS Preview, the total price displayed is £399. After approval, the invoice is sent to the accounti",
+    "date": "2024-07-09T12:51:22+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2024-07-09"
+  }
+]

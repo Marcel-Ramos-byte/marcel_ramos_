@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253 Pre-Auth RCE)",
+    "url": "https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/",
+    "summary": "Three posts? In three days? Are we insane? We're home alone, there's no one to stop us, and we're up past bedtime. So, we need to talk about Splunk. On June 10th, Splunk published this CVE-2026-20253 advisory : It has everything that we",
+    "date": "2026-06-12T20:35:13+00:00",
+    "source": "watchTowr Labs",
+    "category": "Pesquisa e exploração",
+    "day": "2026-06-12"
+  },
+  {
+    "title": "Marking Your Own Homework (Check Point Remote Access VPN IKEv1 Authentication Bypass CVE-2026-50751)",
+    "url": "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
+    "summary": "It is yet another day in this parallel universe of security, where the devices we bolt onto the edge of our networks to keep the bad people out are, with remarkable consistency, the exact thing that let the bad people in. While we’ve seemingly had a breather from",
+    "date": "2026-06-12T05:17:20+00:00",
+    "source": "watchTowr Labs",
+    "category": "Pesquisa e exploração",
+    "day": "2026-06-12"
+  }
+]

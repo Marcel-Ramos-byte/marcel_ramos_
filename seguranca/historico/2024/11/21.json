@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Leveraging An Order of Operations Bug to Achieve RCE in Sitecore 8.x - 10.x",
+    "url": "https://www.slcyber.io/research/leveraging-an-order-of-operations-bug-to-achieve-rce-in-sitecore-8-x---10-x",
+    "summary": "Local file disclosure in Sitecore 8.x to 10.x leads to RCE via CVE-2024-46938, an order of operations bug in path normalization.",
+    "date": "2024-11-22T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2024-11-21"
+  }
+]

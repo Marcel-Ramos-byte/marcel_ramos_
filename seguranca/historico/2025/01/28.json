@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Bypassing character blocklists with unicode overflows",
+    "url": "https://portswigger.net/research/bypassing-character-blocklists-with-unicode-overflows",
+    "summary": "Unicode codepoint truncation - also called a Unicode overflow attack - happens when a server tries to store a Unicode character in a single byte. Because the maximum value of a byte is 255, an overflo",
+    "date": "2025-01-28T13:58:28+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2025-01-28"
+  }
+]

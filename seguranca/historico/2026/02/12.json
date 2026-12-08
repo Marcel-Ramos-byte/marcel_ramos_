@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Bypassing Administrator Protection by Abusing UI Access",
+    "url": "https://projectzero.google/2026/02/windows-administrator-protection.html",
+    "summary": "In my last blog post I introduced the new Windows feature, Administrator Protection and how it aimed to create a secure boundary for UAC where one didn’t exist. I described one of the ways I was able to bypass the feature before it was released. In total I found 9 bypasses during my research that have now all been fixed. In this blog post I wanted ",
+    "date": "2026-02-12T08:00:00+00:00",
+    "source": "Project Zero",
+    "category": "Pesquisa e exploração",
+    "day": "2026-02-12"
+  }
+]

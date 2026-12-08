@@ -1,0 +1,11 @@
+[
+  {
+    "title": "CVE-2025-0108: PAN-OS Auth Bypass via Nginx/Apache Path Confusion",
+    "url": "https://www.slcyber.io/research/nginx-apache-path-confusion-to-auth-bypass-in-pan-os-cve-2025-0108",
+    "summary": "Assetnote researchers discover a zero-day authentication bypass in the PAN-OS management interface exploiting Nginx/Apache path confusion.",
+    "date": "2025-02-12T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-02-11"
+  }
+]

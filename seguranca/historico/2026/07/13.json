@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Smashing the ServiceNow Sandbox – Pre Authentication RCE",
+    "url": "https://www.slcyber.io/research/smashing-the-servicenow-sandbox-pre-authentication-rce",
+    "summary": "Searchlight Cyber researchers discover a second pre-auth RCE in ServiceNow (CVE-2026-6875) by escaping the script sandbox via a JavaScript gadget chain, allowing full instance compromise without authentication.",
+    "date": "2026-07-14T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-07-13"
+  },
+  {
+    "title": "Rust-proof your code with our new Testing Handbook chapter",
+    "url": "https://blog.trailofbits.com/2026/07/13/rust-proof-your-code-with-our-new-testing-handbook-chapter/",
+    "summary": "We’ve added a new chapter to our Testing Handbook : a comprehensive guide to security testing Rust programs. This chapter covers the tools and techniques we use at Trail of Bits to validate the security of Rust programs and systems. fn main () {( | f: & dyn Fn ( u128 )-> Box < dyn Iterator < Item = char >+ 'static >| f( * [ & ( 0x7B736D70683F73 u12",
+    "date": "2026-07-13T11:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-07-13"
+  }
+]

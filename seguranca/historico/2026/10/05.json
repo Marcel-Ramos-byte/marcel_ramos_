@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Smashing the token limit with overlapping fragments",
+    "url": "https://portswigger.net/research/smashing-the-token-limit",
+    "summary": "I'm delighted to introduce Alex, my fellow swigger who I've collaborated with in the past with tools like DOM Invader. He showed me that it's possible to exfiltrate larger tokens than demonstrated in",
+    "date": "2026-10-05T15:04:55+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-10-05"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "title": "How an obscure PHP footgun led to RCE in Craft CMS",
+    "url": "https://www.slcyber.io/research/how-an-obscure-php-footgun-led-to-rce-in-craft-cms",
+    "summary": "Craft CMS pre-auth RCE (CVE-2024-56145) via register_argc_argv PHP footgun enabling CLI argument injection and FTP wrapper Twig template loading.",
+    "date": "2024-12-19T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2024-12-18"
+  }
+]

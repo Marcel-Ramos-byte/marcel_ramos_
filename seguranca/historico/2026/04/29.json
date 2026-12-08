@@ -1,0 +1,20 @@
+[
+  {
+    "title": "cPanel Auth Bypass Detection: CVE-2026-41940",
+    "url": "https://www.slcyber.io/research/high-fidelity-check-for-the-cpanel-authentication-bypass-cve-2026-41940",
+    "summary": "Assetnote develops a high-fidelity detection check for the cPanel authentication bypass vulnerability — CVE-2026-41940.",
+    "date": "2026-04-30T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-04-29"
+  },
+  {
+    "title": "The Internet Is Falling Down, Falling Down, Falling Down (cPanel & WHM Authentication Bypass CVE-2026-41940)",
+    "url": "https://labs.watchtowr.com/the-internet-is-falling-down-falling-down-falling-down-cpanel-whm-authentication-bypass-cve-2026-41940/",
+    "summary": "Hello! Yes, it's all a disaster again! Let's get this party started: No comments today, so imagine this: We wrote something that we find very funny, Nobody else gets it, But everyone humors us Just like a typical watchTowr Labs blog introduction. As with all watchTowr",
+    "date": "2026-04-29T17:19:19+00:00",
+    "source": "watchTowr Labs",
+    "category": "Pesquisa e exploração",
+    "day": "2026-04-29"
+  }
+]

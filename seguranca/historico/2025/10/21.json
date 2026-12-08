@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Magento RCE via Nested Deserialization: CVE-2025-54236",
+    "url": "https://www.slcyber.io/research/why-nested-deserialization-is-still-harmful-magento-rce-cve-2025-54236",
+    "summary": "Assetnote discovers an unauthenticated RCE in Magento via unsafe nested PHP deserialization — CVE-2025-54236.",
+    "date": "2025-10-22T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-10-21"
+  }
+]

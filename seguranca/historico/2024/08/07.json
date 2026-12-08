@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Splitting the email atom: exploiting parsers to bypass access controls",
+    "url": "https://portswigger.net/research/splitting-the-email-atom",
+    "summary": "Some websites parse email addresses to extract the domain and infer which organisation the owner belongs to. This pattern makes email-address parser discrepancies critical. Predicting which domain an",
+    "date": "2024-08-07T21:32:47+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2024-08-07"
+  },
+  {
+    "title": "Listen to the whispers: web timing attacks that actually work",
+    "url": "https://portswigger.net/research/listen-to-the-whispers-web-timing-attacks-that-actually-work",
+    "summary": "Websites are riddled with timing oracles eager to divulge their innermost secrets. It's time we started listening to them. In this paper, I'll unleash novel attack concepts to coax out server secrets",
+    "date": "2024-08-07T18:10:21+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2024-08-07"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Next.js Middleware Bypass CVE-2025-29927: Due Diligence Analysis",
+    "url": "https://www.slcyber.io/research/doing-the-due-diligence-analysing-the-next-js-middleware-bypass-cve-2025-29927",
+    "summary": "Assetnote performs a deep-dive analysis of the Next.js middleware authentication bypass CVE-2025-29927, covering in-the-wild exploitability.",
+    "date": "2025-03-24T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-03-23"
+  }
+]

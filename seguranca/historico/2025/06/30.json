@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Persistent XSS on Every AEM Cloud Site: CVE-2025-47114 & CVE-2025-47115",
+    "url": "https://www.slcyber.io/research/how-we-got-persistent-xss-on-every-aem-cloud-site-thrice",
+    "summary": "Assetnote discovers and exploits persistent XSS three consecutive times on all 45,000+ AEM cloud sites via CDN proxy misconfiguration.",
+    "date": "2025-07-01T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-06-30"
+  }
+]

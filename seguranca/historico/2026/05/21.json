@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Two Bypasses for Chrome's Sanitizer API",
+    "url": "https://www.slcyber.io/research/two-bypasses-for-chromes-sanitizer-api",
+    "summary": "Assetnote discovers two techniques for bypassing Chrome's Sanitizer API, allowing malicious scripts to survive HTML sanitization.",
+    "date": "2026-05-22T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-05-21"
+  }
+]

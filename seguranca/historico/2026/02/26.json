@@ -1,0 +1,11 @@
+[
+  {
+    "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
+    "url": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
+    "summary": "In my previous blog post I mentioned the GetProcessHandleFromHwnd API. This was an API I didn’t know existed until I found a publicly disclosed UAC bypass using the Quick Assist UI Access application. This API looked interesting so I thought I should take a closer look. I typically start by reading the documentation for an API I don’t know about, a",
+    "date": "2026-02-26T08:00:00+00:00",
+    "source": "Project Zero",
+    "category": "Pesquisa e exploração",
+    "day": "2026-02-26"
+  }
+]

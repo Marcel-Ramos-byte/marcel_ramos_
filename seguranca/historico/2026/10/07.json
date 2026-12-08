@@ -1,0 +1,11 @@
+[
+  {
+    "title": "A JPEG, a Race, and a Ghost: Breaking Discourse's Image Pipeline",
+    "url": "https://www.slcyber.io/research/a-jpeg-a-race-and-a-ghost-breaking-discourses-image-pipeline",
+    "summary": "We discovered an arbitrary file read vulnerability in Discourse's image pipeline by chaining a JPEG race condition with ImageMagick and Ghostscript.",
+    "date": "2026-10-07T10:30:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-10-07"
+  }
+]

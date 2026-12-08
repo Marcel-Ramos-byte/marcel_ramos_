@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Introducing the URL validation bypass cheat sheet",
+    "url": "https://portswigger.net/research/introducing-the-url-validation-bypass-cheat-sheet",
+    "summary": "URL validation bypasses are the root cause of numerous vulnerabilities including many instances of SSRF, CORS misconfiguration, and open redirection. These work by using ambiguous URLs to trigger URL",
+    "date": "2024-09-03T14:52:12+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2024-09-03"
+  }
+]

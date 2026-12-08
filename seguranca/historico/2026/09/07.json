@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Out of Bounds, Out of Sandbox: RCE in Go JavaScript Engine",
+    "url": "https://www.slcyber.io/research/out-of-bounds-out-of-sandbox-rce-goja",
+    "summary": "We discovered a previously unknown vulnerability in Goja, a JS engine used by apps like Zendesk and Nuclei - and responsibly disclosed it before any one could exploit it.",
+    "date": "2026-09-07T05:17:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2026-09-07"
+  }
+]

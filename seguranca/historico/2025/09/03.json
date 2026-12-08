@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Cookie Chaos: How to bypass __Host and __Secure cookie prefixes",
+    "url": "https://portswigger.net/research/cookie-chaos-how-to-bypass-host-and-secure-cookie-prefixes",
+    "summary": "Browsers added cookie prefixes to protect your sessions and stop attackers from setting harmful cookies. In this post, you’ll see how to bypass cookie defenses using discrepancies in browser and serve",
+    "date": "2025-09-03T14:46:23+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2025-09-03"
+  }
+]

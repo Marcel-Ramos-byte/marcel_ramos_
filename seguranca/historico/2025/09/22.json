@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Kali Linux 2025.3 Release (Vagrant & Nexmon)",
+    "url": "https://www.kali.org/blog/kali-linux-2025-3-release/",
+    "summary": "Another quarter, another drop - Kali 2025.3 is now here! Bringing you another round of updates, new features and introducing some new tools - pushing Kali further. The summary of the changelog since the 2025.2 release from June is: Packer & Vagrant - HashiCorp’s products have had a refresh Nexmon Support - Monitor mode and injection for Raspberry P",
+    "date": "2025-09-23T00:00:00+00:00",
+    "source": "Kali Linux",
+    "category": "Ferramentas de pentest",
+    "day": "2025-09-22"
+  }
+]

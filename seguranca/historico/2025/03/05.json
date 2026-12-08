@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Sitecore CVE-2025-27218: Pre-Auth RCE via Unsafe Deserialization",
+    "url": "https://www.slcyber.io/research/sitecore-unsafe-deserialisation-again-cve-2025-27218",
+    "summary": "Assetnote finds a pre-authentication remote code execution vulnerability in Sitecore 10.4 via unsafe BinaryFormatter deserialization.",
+    "date": "2025-03-06T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-03-05"
+  }
+]

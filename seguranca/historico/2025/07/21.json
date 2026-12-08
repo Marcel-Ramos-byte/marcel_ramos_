@@ -1,0 +1,11 @@
+[
+  {
+    "title": "ETQ Reliance RCE: Auth Bypass via Trailing Space (CVE-2025-34143)",
+    "url": "https://www.slcyber.io/research/how-we-accidentally-discovered-a-remote-code-execution-vulnerability-in-etq-reliance",
+    "summary": "Assetnote discovers four CVEs in ETQ Reliance quality management software including an auth bypass and RCE via a trailing space in the login screen.",
+    "date": "2025-07-22T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-07-21"
+  }
+]

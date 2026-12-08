@@ -1,0 +1,20 @@
+[
+  {
+    "title": "RCE in Lighthouse Studio Survey Software (CVE-2025-34300)",
+    "url": "https://www.slcyber.io/research/rce-in-the-most-popular-survey-software-youve-never-heard-of",
+    "summary": "Assetnote uncovers a remote code execution vulnerability in Lighthouse Studio survey software affecting any web server hosting the Perl CGI scripts.",
+    "date": "2025-07-16T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-07-15"
+  },
+  {
+    "title": "Repeater Strike: manual testing, amplified",
+    "url": "https://portswigger.net/research/repeater-strike-manual-testing-amplified",
+    "summary": "Manual testing doesn't have to be repetitive. In this post, we're introducing Repeater Strike - a new AI-powered Burp Suite extension designed to automate the hunt for IDOR and similar vulnerabilities",
+    "date": "2025-07-15T13:46:37+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2025-07-15"
+  }
+]

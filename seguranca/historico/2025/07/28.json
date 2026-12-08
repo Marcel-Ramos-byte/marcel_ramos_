@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Kali Linux & Containerization (Apple's Container)",
+    "url": "https://www.kali.org/blog/kali-apple-container-containerization/",
+    "summary": "If you’re an Apple user, you may have heard of Apple’s upcoming feature Containerization during WWDC 2025 . Quick summary: Container is a CLI tool, which works with Containerization . This is what end-users interact with . Containerization handles creating the containers, that talks to Virtualization.framework . Virtualization.framework is the hype",
+    "date": "2025-07-29T00:00:00+00:00",
+    "source": "Kali Linux",
+    "category": "Ferramentas de pentest",
+    "day": "2025-07-28"
+  },
+  {
+    "title": "AEM Forms Pre-Auth Vulnerabilities: Struts Devmode RCE & XXE",
+    "url": "https://www.slcyber.io/research/struts-devmode-in-2025-critical-pre-auth-vulnerabilities-in-adobe-experience-manager-forms",
+    "summary": "Assetnote discloses three critical pre-auth vulnerabilities in AEM Forms including Struts2 devmode RCE and XXE — CVE-2025-49533, CVE-2025-54253, CVE-2025-54254.",
+    "date": "2025-07-29T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-07-28"
+  }
+]

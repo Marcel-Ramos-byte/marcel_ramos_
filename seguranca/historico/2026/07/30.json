@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Building secure Uniswap v4 hooks",
+    "url": "https://blog.trailofbits.com/2026/07/30/building-secure-uniswap-v4-hooks/",
+    "summary": "Uniswap v4 hooks let developers add custom behavior to pools, including dynamic fees, custom accounting, and external integrations. This flexibility moves some security responsibilities into application and hook code. The Cork and Bunni exploits are two app-level incidents that show what can go wrong in that code. Together, they account for more th",
+    "date": "2026-07-30T11:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-07-30"
+  }
+]

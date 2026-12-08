@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Oracle Identity Manager Pre-Auth RCE: CVE-2025-61757",
+    "url": "https://www.slcyber.io/research/breaking-oracles-identity-manager-pre-auth-rce",
+    "summary": "Assetnote discovers a pre-authentication remote code execution vulnerability in Oracle Identity Manager — CVE-2025-61757.",
+    "date": "2025-11-20T00:00:00+00:00",
+    "source": "Assetnote / Searchlight Cyber",
+    "category": "Pesquisa e exploração",
+    "day": "2025-11-19"
+  }
+]

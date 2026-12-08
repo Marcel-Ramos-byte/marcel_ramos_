@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Blind trust: stealing credentials through CSP",
+    "url": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
+    "summary": "Content Security Policy is supposed to be the safety net that stops an HTML injection from turning into XSS. Usually it works. But sometimes it doesn't, because the policy allows-lists a domain that h",
+    "date": "2026-11-11T14:26:01+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-11-11"
+  }
+]
