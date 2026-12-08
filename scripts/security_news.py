@@ -1,0 +1,60 @@
+"""Collect public RSS/Atom metadata for the static site."""
+import json
+import re
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from html import unescape
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
+import xml.etree.ElementTree as ET
+
+SOURCES = [
+    ('PortSwigger', 'Pesquisa e exploração', 'https://portswigger.net/research/rss'),
+    ('Project Zero', 'Pesquisa e exploração', 'https://googleprojectzero.blogspot.com/feeds/posts/default'),
+    ('Trail of Bits', 'Segurança de software', 'https://blog.trailofbits.com/feed/'),
+    ('Kali Linux', 'Ferramentas de pentest', 'https://www.kali.org/rss.xml'),
+    ('r/netsec', 'Pesquisa e exploração', 'https://www.reddit.com/r/netsec/.rss'),
+    ('Assetnote', 'Pesquisa e exploração', 'https://www.assetnote.io/rss.xml'),
+]
+def clean(s):
+    return ' '.join(unescape(re.sub(r'<[^>]*>', ' ', s or '')).split())
+def date(s):
+    try:
+        try:
+            d = datetime.fromisoformat(s.replace('Z', '+00:00'))
+        except ValueError:
+            d = parsedate_to_datetime(s)
+        return d.replace(tzinfo=d.tzinfo or timezone.utc).astimezone(timezone.utc).isoformat()
+    except (ValueError, TypeError, OverflowError):
+        return ''
+def collect(url):
+    with urlopen(Request(url, headers={'User-Agent': 'MarcelLabs RSS reader/1.0'}), timeout=15) as r:
+        data = r.read(2_000_001)
+    if len(data)>2_000_000 or b'<!DOCTYPE' in data.upper() or b'<!ENTITY' in data.upper():
+        raise ValueError('Invalid feed')
+    root = ET.fromstring(data)
+    for el in root.iter():
+        el.tag = el.tag.rsplit('}', 1)[-1]
+    for e in (root.findall('.//item') or root.findall('.//entry'))[:40]:
+        link = next((l.get('href') or l.text for l in e.findall('link') if l.get('rel', 'alternate') == 'alternate'), '') or ''
+        title = clean(e.findtext('title'))
+        if urlsplit(link).scheme != 'https' or not urlsplit(link).hostname or not title:
+            continue
+        yield dict(title=title[:300], url=link, summary=clean(e.findtext('description') or e.findtext('summary'))[:350], date=date(e.findtext('pubDate') or e.findtext('published') or e.findtext('updated') or ''))
+def main():
+    items, failed = {}, []
+    for source, category, url in SOURCES:
+        try:
+            entries = list(collect(url))
+            if not entries:
+                raise ValueError('Empty feed')
+            for item in entries:
+                items.setdefault(item['url'], dict(item, source=source, category=category))
+        except Exception as exc:
+            print(f'Feed unavailable: {source}: {exc}')
+            failed.append(source)
+    out = Path(__file__).resolve().parent.parent / 'dist' / 'seguranca' / 'news.json'
+    out.write_text(json.dumps(dict(updated=datetime.now(timezone.utc).isoformat(), failed=failed, items=sorted(items.values(), key=lambda x:x['date'], reverse=True)), ensure_ascii=False), encoding='utf-8')
+if __name__ == '__main__':
+    main()

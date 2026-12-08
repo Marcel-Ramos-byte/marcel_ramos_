@@ -2,6 +2,8 @@ name: Publicar Marcel Labs
 on:
   push:
     branches: [main, master]
+  schedule:
+    - cron: '23 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,6 +24,7 @@ jobs:
         with:
           python-version: '3.x'
       - run: python3 scripts/build.py
+      - run: python3 scripts/security_news.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

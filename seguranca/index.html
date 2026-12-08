@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Segurança | Marcel Labs</title>
+<style>
+:root{color-scheme:dark;--bg:#080d19;--panel:#111c30;--line:#ffffff1c;--text:#eef6ff;--muted:#9daec7;--cyan:#5eead4;--blue:#70a8ff;font:16px Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+.ambient{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse 45% 42% at 84% 7%,#14467d75,transparent),radial-gradient(ellipse 45% 40% at 9% 45%,#0d4b5070,transparent),linear-gradient(160deg,#080d19,#0a1425)}
+.ambient:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(#0009,transparent 85%)}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(22px);background:#080d19c9;border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;gap:26px;justify-content:space-between}
+.brand{font-size:1.08rem;font-weight:850;letter-spacing:-.04em;display:flex;align-items:center;gap:12px;white-space:nowrap}
+.logo{display:grid;place-items:center;width:37px;height:37px;border:1px solid #5eead477;border-radius:11px;background:linear-gradient(135deg,#1b5861,#102d4a);box-shadow:0 0 30px #5eead42a;color:#a4fff0;font-weight:900}
+.brand em{font-style:normal;color:var(--cyan)}
+.links{display:flex;align-items:center;gap:25px;font-size:.9rem;color:#b7c5da}.links a:hover{color:white}
+.navcta{border:1px solid #5eead45b;padding:10px 15px;border-radius:10px;background:#5eead410;color:#b6fff2;font-weight:650;font-size:.88rem;transition:.2s}.navcta:hover{background:#5eead425;transform:translateY(-2px)}
+.menu{display:none;border:1px solid var(--line);background:#152239;color:#fff;padding:9px 13px;border-radius:10px}
+.hero{position:relative;padding:106px 0 96px;display:grid;grid-template-columns:1.3fr .7fr;gap:38px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#9dfce6;font-size:.78rem;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:#5eead4;box-shadow:0 0 0 5px #5eead418,0 0 20px #5eead4}
+h1{font-size:clamp(3.2rem,7.8vw,6.3rem);line-height:1.03;letter-spacing:-.075em;margin:25px 0 24px;font-weight:850}
+.gradient{background:linear-gradient(105deg,#f4fbff 5%,#70a8ff 48%,#5eead4 95%);background-clip:text;color:transparent}
+.lead{font-size:1.12rem;line-height:1.8;color:var(--muted);max-width:630px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;gap:12px;align-items:center;padding:15px 21px;border-radius:12px;font-weight:760;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px)}.primary{color:#07111c;background:linear-gradient(110deg,#65e7d3,#79a9ff);box-shadow:0 12px 34px #4c9cd32c}.secondary{border:1px solid #ffffff35;background:#ffffff08}
+.orbit{height:320px;position:relative;display:grid;place-items:center;isolation:isolate}
+.ring{position:absolute;border:1px solid #78b6fa42;border-radius:50%;width:280px;height:280px;box-shadow:0 0 90px #48c7dc13,inset 0 0 80px #70a8ff0d;animation:spin 32s linear infinite}
+.ring:before,.ring:after{content:"";position:absolute;border-radius:50%;width:12px;height:12px;background:#5eead4;box-shadow:0 0 25px #5eead4;top:24px;left:40px}
+.ring:after{background:#79a9ff;top:auto;left:auto;right:26px;bottom:35px}
+.ring2{width:205px;height:205px;border-style:dashed;animation-direction:reverse;animation-duration:40s;opacity:.8}
+.core{width:148px;height:148px;display:grid;place-items:center;border:1px solid #86d9fa66;border-radius:35px;transform:rotate(-12deg);background:linear-gradient(145deg,#183b57,#102039);box-shadow:0 20px 80px #0008,0 0 75px #52b6f73b;font-size:4rem;font-weight:900;letter-spacing:-.12em}
+.core span{transform:rotate(12deg);background:linear-gradient(140deg,#80e9ff,#a1fbdc);background-clip:text;color:transparent}
+@keyframes spin{to{transform:rotate(360deg)}}
+.divider{border-top:1px solid var(--line)}
+.section{padding:68px 0 100px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.kicker{font-size:.75rem;color:var(--cyan);text-transform:uppercase;letter-spacing:.18em;font-weight:800}
+h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.055em;margin:10px 0 8px}p{margin:0}.hint{color:var(--muted);line-height:1.7}
+.search{background:#121f34;border:1px solid #34445c;border-radius:12px;color:#fff;padding:13px 15px;min-width:240px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{position:relative;display:flex;flex-direction:column;min-height:330px;padding:30px;border:1px solid #ffffff22;border-radius:22px;background:linear-gradient(140deg,#17253cdb,#10192ac9);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-7px);border-color:#8ed9ff80;box-shadow:0 25px 70px #0006}
+.card:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;right:-85px;top:-100px;background:#4fa8fa16;filter:blur(5px);pointer-events:none}
+.card.weather:after{background:#40f0c624}
+.card-icon{width:65px;height:65px;border-radius:18px;display:grid;place-items:center;font-size:2rem;background:#508ffb1d;border:1px solid #508ffb44;margin-bottom:27px}
+.weather .card-icon{background:#5eead41a;border-color:#5eead444}
+.card h3{font-size:1.6rem;letter-spacing:-.035em;margin:0 0 10px}.card p{color:#aabbd1;line-height:1.7;max-width:420px}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:19px}.tags span{border:1px solid #ffffff24;background:#ffffff08;padding:6px 9px;border-radius:7px;font-size:.72rem;color:#b8c9dd}
+.card-link{display:flex;align-items:center;gap:10px;color:#a4f8e8;font-weight:750;margin-top:auto;padding-top:26px}
+[hidden]{display:none!important}.empty{display:none;padding:25px;color:var(--muted);border:1px dashed #ffffff40;border-radius:12px}.empty.show{display:block}
+.bottom{padding:32px 0;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:.84rem;color:#93a5bd}
+.reveal{opacity:1;transform:translateY(20px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.nav{min-height:66px}.menu{display:block}.links{display:none;position:absolute;top:65px;left:0;right:0;padding:18px 20px;background:#0e192c;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.links.open{display:flex}.navcta{display:none}.hero{grid-template-columns:1fr;padding:68px 0 45px}.orbit{height:220px;grid-row:1}.ring{width:190px;height:190px}.ring2{width:135px;height:135px}.core{width:105px;height:105px;border-radius:25px;font-size:3rem}.cards{grid-template-columns:1fr}.section{padding:55px 0}.search{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.news{display:grid;gap:16px}.news article{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow-wrap:anywhere}.news h3{margin:8px 0}.news a:hover{color:var(--cyan)}.filters{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}.filters>*{max-width:100%}.news p{line-height:1.6;color:var(--muted)}.meta{color:var(--cyan);font-size:.85rem}
+</style></head><body><div class="ambient" aria-hidden="true"></div><header class="top"><nav class="wrap nav"><a class="brand" href="../"><span class="logo">M.</span><span>MARCEL <em>LABS</em></span></a><a class="navcta" href="../">Voltar ao início</a><a href="../">Início</a></nav></header>
+<main class="wrap section"><span class="kicker">Security Research</span><h2>Segurança técnica</h2><p class="hint">Pesquisas, ferramentas e técnicas de segurança. Publicações no idioma original.</p><div class="filters"><input class="search" id="query" type="search" aria-label="Pesquisar publicações" placeholder="Pesquisar…"><select class="search" id="source" aria-label="Fonte"><option value="">Todas as fontes</option></select><select class="search" id="category" aria-label="Categoria"><option value="">Todas as categorias</option></select></div><p class="hint" id="status" role="status">Carregando publicações…</p><div class="news" id="news"></div></main><script src="news.js" defer></script></body></html>
