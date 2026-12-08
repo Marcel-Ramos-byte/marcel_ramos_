@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
@@ -44,7 +45,15 @@ def collect(url):
             continue
         yield dict(title=title[:300], url=link, summary=clean(e.findtext('description') or e.findtext('summary'))[:350], date=date(e.findtext('pubDate') or e.findtext('published') or e.findtext('updated') or ''))
 def main():
+    root = Path(__file__).resolve().parent.parent
+    archive = root / 'seguranca' / 'historico'
     items, failed = {}, []
+    for file in sorted(archive.glob('*/*/*.json')):
+        for item in json.loads(file.read_text(encoding='utf-8')):
+            items[item['url']] = item
+    if (archive / 'undated.json').exists():
+        for item in json.loads((archive / 'undated.json').read_text(encoding='utf-8')):
+            items[item['url']] = item
     for source, category, url in SOURCES:
         try:
             entries = list(collect(url))
@@ -55,7 +64,21 @@ def main():
         except Exception as exc:
             print(f'Feed unavailable: {source}: {exc}')
             failed.append(source)
-    out = Path(__file__).resolve().parent.parent / 'dist' / 'seguranca' / 'news.json'
+    groups = {}
+    for item in items.values():
+        day = datetime.fromisoformat(item['date']).astimezone(ZoneInfo('America/Sao_Paulo')).date().isoformat() if item['date'] else 'sem-data'
+        item['day'] = day
+        if day != 'sem-data':
+            groups.setdefault(day, []).append(item)
+    for day, entries in groups.items():
+        y, m, d = day.split('-')
+        file = archive / y / m / (d + '.json')
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_text(json.dumps(sorted(entries, key=lambda x: x['date'], reverse=True), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    undated = archive / 'undated.json'
+    undated.parent.mkdir(parents=True, exist_ok=True)
+    undated.write_text(json.dumps([x for x in items.values() if x['day']=='sem-data'], ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    out = root / 'dist' / 'seguranca' / 'news.json'
     out.write_text(json.dumps(dict(updated=datetime.now(timezone.utc).isoformat(), failed=failed, items=sorted(items.values(), key=lambda x:x['date'], reverse=True)), ensure_ascii=False), encoding='utf-8')
 if __name__ == '__main__':
     main()
