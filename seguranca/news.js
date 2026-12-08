@@ -1,7 +1,8 @@
 'use strict';
 const $=id=>document.getElementById(id);
 let items=[], note='', loading=null, ready=false;
-const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+function dayOf(value){const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(value);const get=t=>parts.find(p=>p.type===t).value;return get('year')+'-'+get('month')+'-'+get('day');}
+const today=()=>dayOf(new Date());
 $('day').value=$('day').max=today();
 function changeDay(delta){const d=new Date(($('day').value||today())+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+delta);$('day').value=d.toISOString().slice(0,10);$('allDays').checked=false;render();}
 $('prev').onclick=()=>changeDay(-1);
@@ -13,7 +14,7 @@ function render(){
  $('next').disabled=$('day').value>=today();
  if(!ready)return;
  const q=$('query').value.toLowerCase().trim(), s=$('source').value,c=$('category').value;
- const found=items.filter(x=>($('allDays').checked||x.day===$('day').value)&&(!s||x.source===s)&&(!c||x.category===c)&&(!q||[x.title,x.summary,x.source].join(' ').toLowerCase().includes(q)));
+ const found=items.filter(x=>($('allDays').checked||(x.day||(x.date?dayOf(new Date(x.date)):''))===$('day').value)&&(!s||x.source===s)&&(!c||x.category===c)&&(!q||[x.title,x.summary,x.source].join(' ').toLowerCase().includes(q)));
  $('news').replaceChildren();
  for(const x of found){
   let url;try{url=new URL(x.url);if(url.protocol!=='https:')continue;}catch{continue;}
@@ -21,9 +22,9 @@ function render(){
   m.className='meta';m.textContent=[x.source,x.category,x.date?new Date(x.date).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}):'Sem data'].join(' · ');
   link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent=x.title;h.append(link);p.textContent=x.summary;a.append(m,h,p);$('news').append(a);
  }
- $('status').textContent=(found.length ? found.length+' publicações. ' : 'Nenhuma publicação encontrada. ')+note;
+ $('status').textContent=(found.length ? found.length+' publicações. ' : ($('allDays').checked?'Nenhuma publicação encontrada. ':'Nenhuma publicação nesta data. Marque Todo o histórico para consultar outros dias. '))+note;
 }
-$('filters').addEventListener('submit',e=>{e.preventDefault();if(ready)render();else load();});
+$('filters').addEventListener('submit',e=>{e.preventDefault();if(ready&&items.length)render();else load();});
 for(const id of ['source','category'])$(id).addEventListener('change',()=>{if(ready)render();else load();});
 function load(){if(loading)return loading;$('status').textContent='Carregando publicações…';loading=fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{
  if(!Array.isArray(d.items))throw Error('Invalid data');
