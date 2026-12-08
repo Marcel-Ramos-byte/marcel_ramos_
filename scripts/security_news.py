@@ -15,8 +15,8 @@ SOURCES = [
     ('Project Zero', 'Pesquisa e exploração', 'https://googleprojectzero.blogspot.com/feeds/posts/default'),
     ('Trail of Bits', 'Segurança de software', 'https://blog.trailofbits.com/feed/'),
     ('Kali Linux', 'Ferramentas de pentest', 'https://www.kali.org/rss.xml'),
-    ('r/netsec', 'Pesquisa e exploração', 'https://www.reddit.com/r/netsec/.rss'),
-    ('Assetnote', 'Pesquisa e exploração', 'https://www.assetnote.io/rss.xml'),
+    ('watchTowr Labs', 'Pesquisa e exploração', 'https://labs.watchtowr.com/rss/'),
+    ('Assetnote / Searchlight Cyber', 'Pesquisa e exploração', 'https://www.slcyber.io/research/feed/'),
 ]
 def clean(s):
     return ' '.join(unescape(re.sub(r'<[^>]*>', ' ', s or '')).split())
