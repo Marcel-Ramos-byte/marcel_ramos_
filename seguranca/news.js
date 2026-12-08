@@ -5,7 +5,24 @@ function safeLink(x){try{const u=new URL(x.url);return u.protocol==='https:'&&!u
 let items=[], note='', loading=null, ready=false, allDays=true;
 function dayOf(value){const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(value);const get=t=>parts.find(p=>p.type===t).value;return get('year')+'-'+get('month')+'-'+get('day');}
 const today=()=>dayOf(new Date());
-$('day').value=$('day').max=today();
+$('day').value=today();
+let month=today().slice(0,7);
+function calendar(){
+ const [y,m]=month.split('-').map(Number), first=new Date(Date.UTC(y,m-1,1)), count=new Date(Date.UTC(y,m,0)).getUTCDate();
+ $('monthLabel').textContent=first.toLocaleDateString('pt-BR',{month:'long',year:'numeric',timeZone:'UTC'});
+ $('monthNext').disabled=month>=today().slice(0,7);
+ const days=new Map();for(const x of items){const d=x.day||(x.date?dayOf(new Date(x.date)):'');days.set(d,(days.get(d)||0)+1);}
+ const grid=$('calendarGrid');grid.replaceChildren();
+ for(const name of ['D','S','T','Q','Q','S','S']){const e=document.createElement('span');e.textContent=name;grid.append(e);}
+ for(let i=0;i<first.getUTCDay();i++)grid.append(document.createElement('span'));
+ for(let i=1;i<=count;i++){const d=month+'-'+String(i).padStart(2,'0'),b=document.createElement('button'),n=days.get(d)||0;b.type='button';b.textContent=i;b.disabled=d>today();b.setAttribute('aria-label',d.split('-').reverse().join('/')+' — '+n+' publicações');b.setAttribute('aria-pressed',String(!allDays&&d===$('day').value));if(n)b.classList.add('has-news');b.onclick=()=>{$('day').value=d;allDays=false;toggleCalendar(false);render();};grid.append(b);}
+}
+function toggleCalendar(open){$('calendarPanel').hidden=!open;$('calendarToggle').setAttribute('aria-expanded',String(open));if(open){month=$('day').value.slice(0,7);calendar();}}
+$('calendarToggle').onclick=()=>toggleCalendar($('calendarPanel').hidden);
+function moveMonth(delta){const [y,m]=month.split('-').map(Number);month=new Date(Date.UTC(y,m-1+delta,1)).toISOString().slice(0,7);calendar();}
+$('monthPrev').onclick=()=>moveMonth(-1);
+$('monthNext').onclick=()=>moveMonth(1);
+$('calendarPanel').addEventListener('keydown',e=>{if(e.key==='Escape'){toggleCalendar(false);$('calendarToggle').focus();}});
 function changeDay(delta){const d=new Date(($('day').value||today())+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+delta);$('day').value=d.toISOString().slice(0,10);allDays=false;render();}
 $('prev').onclick=()=>changeDay(-1);
 $('next').onclick=()=>changeDay(1);
@@ -13,6 +30,8 @@ $('today').onclick=()=>{$('day').value=today();allDays=false;render();};
 $('day').onchange=()=>{allDays=false;render();};
 $('allDays').onclick=()=>{allDays=true;render();};
 function render(){
+ $('calendarToggle').textContent=$('day').value.split('-').reverse().join('/');
+ if(!$('calendarPanel').hidden)calendar();
  $('allDays').setAttribute('aria-pressed',String(allDays));
  $('today').setAttribute('aria-pressed',String(!allDays&&$('day').value===today()));
  $('next').disabled=$('day').value>=today();
