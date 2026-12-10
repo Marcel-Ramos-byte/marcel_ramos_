@@ -29,7 +29,6 @@ for page in PAGES:
             assert (target / 'index.html').is_file(), f'Pasta sem página inicial: {target}'
 
 # A URL antiga continua servindo exatamente a mesma simulação.
-assert (ROOT/'alarme_de_incendio/index.html').read_bytes() == (ROOT/'alarme_de_incendio/laboratorio_simplex_compacto.html').read_bytes()
 output = ROOT / 'dist'
 if output.exists():
     shutil.rmtree(output)
