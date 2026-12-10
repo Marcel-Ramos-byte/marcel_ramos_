@@ -1,5 +1,14 @@
 [
   {
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+    "summary": "Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution i",
+    "date": "2026-12-10T12:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-12-10"
+  },
+  {
     "title": "#1 iDroid: No flashing, keep your Android. Open the app and you are in iOS: native speed, up to 120 FPS.",
     "url": "https://dailylaunch.org/p/idroid",
     "summary": "No flashing, keep your Android. Open the app and you are in iOS: native speed, up to 120 FPS.",
@@ -150,6 +159,15 @@
     "date": "2026-12-10T09:00:00+00:00",
     "source": "Daily Launch",
     "category": "Lançamentos e tecnologia",
+    "day": "2026-12-10"
+  },
+  {
+    "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+    "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+    "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumpt",
+    "date": "2026-12-10T08:00:00+00:00",
+    "source": "Project Zero",
+    "category": "Pesquisa e exploração",
     "day": "2026-12-10"
   }
 ]
