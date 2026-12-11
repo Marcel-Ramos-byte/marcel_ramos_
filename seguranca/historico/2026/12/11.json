@@ -1,0 +1,146 @@
+[
+  {
+    "title": "DOM Invader v3",
+    "url": "https://portswigger.net/research/dom-invader-v3",
+    "summary": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place of the original. Everything the original",
+    "date": "2026-12-11T11:02:56+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#3 Claude Duet by Anthropic: Start your day with the morning brief, a single notification that includes priorities, quick decisions, and prep for each meeting: the pre-read, the latest from Slack, and who’s in the room.",
+    "url": "https://dailylaunch.org/p/claude-duet-by-anthropic",
+    "summary": "Start your day with the morning brief, a single notification that includes priorities, quick decisions, and prep for each meeting: the pre-read, the latest from Slack, and who’s in the room.",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#4 tear: Deterministic simulation and model-based testing. Verify your code.",
+    "url": "https://dailylaunch.org/p/tear",
+    "summary": "Deterministic simulation and model-based testing. Verify your code.",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#9 tumblewick-sim: Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with…",
+    "url": "https://dailylaunch.org/p/tumblewick-sim",
+    "summary": "Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#12 cowlick-hair: Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add…",
+    "url": "https://dailylaunch.org/p/cowlick-hair",
+    "summary": "Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#13 clayvane-sculpt: Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets…",
+    "url": "https://dailylaunch.org/p/clayvane-sculpt",
+    "summary": "Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#14 Ideogram 4.6 Dev: Image to image model by ideogram-ai",
+    "url": "https://dailylaunch.org/p/ideogram-4-6-dev",
+    "summary": "Image to image model by ideogram-ai",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#15 Ultra-wideband pt. 1: How does ultra-wideband (uwb) work? an interactive, visual intuition for uwb pulses, bandwidth, and the…",
+    "url": "https://dailylaunch.org/p/ultra-wideband-pt-1",
+    "summary": "How does ultra-wideband (uwb) work? an interactive, visual intuition for uwb pulses, bandwidth, and the…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#18 thicketry-scatter: Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry…",
+    "url": "https://dailylaunch.org/p/thicketry-scatter",
+    "summary": "Scatter brush add-on for Blender: paint grass, flowers, rocks and trees across any surface with a Geometry…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#19 quadloom-retopo: Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD…",
+    "url": "https://dailylaunch.org/p/quadloom-retopo",
+    "summary": "Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#21 dollyard-camera: Camera toolkit for Blender: build dolly track and crane rigs, add handheld camera shake, manage numbered…",
+    "url": "https://dailylaunch.org/p/dollyard-camera",
+    "summary": "Camera toolkit for Blender: build dolly track and crane rigs, add handheld camera shake, manage numbered…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#28 Cekura: Compare voice agent platforms, realtime speech-to-speech models, speech-to-text systems and text-to-speech…",
+    "url": "https://dailylaunch.org/p/cekura",
+    "summary": "Compare voice agent platforms, realtime speech-to-speech models, speech-to-text systems and text-to-speech…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#32 banana3-25d-parallax: Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition —…",
+    "url": "https://dailylaunch.org/p/banana3-25d-parallax",
+    "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition —…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#33 covex-neuron: Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+    "url": "https://dailylaunch.org/p/covex-neuron",
+    "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#36 simbox: Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators,…",
+    "url": "https://dailylaunch.org/p/simbox",
+    "summary": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators,…",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  },
+  {
+    "title": "#40 theta: Theta - a foundation model of neural networks",
+    "url": "https://dailylaunch.org/p/theta",
+    "summary": "Theta - a foundation model of neural networks",
+    "date": "2026-12-11T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-11"
+  }
+]
