@@ -1,5 +1,14 @@
 [
   {
+    "title": "Pwned as intended: weaponizing documentation at scale",
+    "url": "https://portswigger.net/research/pwned-as-intended",
+    "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
+    "date": "2026-12-12T17:00:00+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-12-12"
+  },
+  {
     "title": "#1 awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests…",
     "url": "https://dailylaunch.org/p/awesome-free-ai-apis",
     "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests…",
