@@ -1,5 +1,14 @@
 [
   {
+    "title": "What damage can you do with response header injection?",
+    "url": "https://portswigger.net/research/response-header-injection",
+    "summary": "A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant",
+    "date": "2026-12-17T13:56:31+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-12-17"
+  },
+  {
     "title": "#1 Wisdomtable: A playground for life",
     "url": "https://dailylaunch.org/p/wisdomtable",
     "summary": "A playground for life",
