@@ -61,5 +61,14 @@
     "source": "Daily Launch",
     "category": "Lançamentos e tecnologia",
     "day": "2026-12-18"
+  },
+  {
+    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+    "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+    "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the intera",
+    "date": "2026-12-18T08:00:00+00:00",
+    "source": "Project Zero",
+    "category": "Pesquisa e exploração",
+    "day": "2026-12-18"
   }
 ]
