@@ -1,0 +1,110 @@
+[
+  {
+    "title": "XSS golfing with AI",
+    "url": "https://portswigger.net/research/xss-golfing-with-ai",
+    "summary": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector",
+    "date": "2026-12-22T13:55:03+00:00",
+    "source": "PortSwigger",
+    "category": "Pesquisa e exploração",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "Escaping the Lean web editor's sandbox",
+    "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+    "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month",
+    "date": "2026-12-22T12:00:00+00:00",
+    "source": "Trail of Bits",
+    "category": "Segurança de software",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#1 Google Antigravity: • Track your agents' active, waiting, and pinned work across all your projects in one unified dashboard.",
+    "url": "https://dailylaunch.org/p/google-antigravity",
+    "summary": "• Track your agents' active, waiting, and pinned work across all your projects in one unified dashboard.",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#5 OPPO-Pad-Mini-macOS-Release: Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot…",
+    "url": "https://dailylaunch.org/p/oppo-pad-mini-macos-release",
+    "summary": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot…",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#9 Sparcero: Prices and transactions that EU and UK venues must publish under MiFID II, collected from every venue we…",
+    "url": "https://dailylaunch.org/p/sparcero",
+    "summary": "Prices and transactions that EU and UK venues must publish under MiFID II, collected from every venue we…",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#10 Very Good Camera: Very Good Camera is based on the most popular film grades by Very Good Co.",
+    "url": "https://dailylaunch.org/p/very-good-camera",
+    "summary": "Very Good Camera is based on the most popular film grades by Very Good Co.",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#17 ChipCell: A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web…",
+    "url": "https://dailylaunch.org/p/chipcell",
+    "summary": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web…",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#23 Playout: Playout turns the games you play into rewards.",
+    "url": "https://dailylaunch.org/p/playout",
+    "summary": "Playout turns the games you play into rewards.",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#26 Anime-AI-Image-Video-Generator: Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures…",
+    "url": "https://dailylaunch.org/p/anime-ai-image-video-generator",
+    "summary": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures…",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#30 tern: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+    "url": "https://dailylaunch.org/p/tern",
+    "summary": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#37 AI-Waifu-Generator: AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures.…",
+    "url": "https://dailylaunch.org/p/ai-waifu-generator",
+    "summary": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures.…",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  },
+  {
+    "title": "#38 Hidden: Hidden - Mental system is a mentalism tool for close-up performers.",
+    "url": "https://dailylaunch.org/p/hidden",
+    "summary": "Hidden - Mental system is a mentalism tool for close-up performers.",
+    "date": "2026-12-22T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-22"
+  }
+]
