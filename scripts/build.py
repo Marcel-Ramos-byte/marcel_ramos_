@@ -33,7 +33,7 @@ output = ROOT / 'dist'
 if output.exists():
     shutil.rmtree(output)
 output.mkdir()
-for name in ('index.html', '404.html', 'mapas_mentais', '.nojekyll', 'assets', 'caldeira', 'clima', 'alarme_de_incendio', 'seguranca'):
+for name in ('index.html', '404.html', 'mapas_mentais', '.nojekyll', 'assets', 'caldeira', 'clima', 'alarme_de_incendio', 'seguranca', 'questionario_maturidade'):
     source = ROOT / name
     if source.is_dir():
         shutil.copytree(source, output / name)
