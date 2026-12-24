@@ -1,0 +1,92 @@
+[
+  {
+    "title": "#1 Adriankrebs: I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking…",
+    "url": "https://dailylaunch.org/p/adriankrebs",
+    "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking…",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#2 Inferrax: Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://dailylaunch.org/p/inferrax",
+    "summary": "Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#12 skyfall: A local-first computer-use agent for macOS.",
+    "url": "https://dailylaunch.org/p/skyfall",
+    "summary": "A local-first computer-use agent for macOS.",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#20 GLM 5.4: GLM-5.4 is our first flagship model built on the Loop Transformer architecture, reaching intelligence…",
+    "url": "https://dailylaunch.org/p/glm-5-4",
+    "summary": "GLM-5.4 is our first flagship model built on the Loop Transformer architecture, reaching intelligence…",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#22 ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied…",
+    "url": "https://dailylaunch.org/p/zdtaichu5-1-4b",
+    "summary": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied…",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#24 Beer Tap: A little turn can make a big splash.",
+    "url": "https://dailylaunch.org/p/beer-tap",
+    "summary": "A little turn can make a big splash.",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#27 Rarewords: Think of a word that no one else will. Five prompts a day, and the rarer the word, the higher it ranks.",
+    "url": "https://dailylaunch.org/p/rarewords",
+    "summary": "Think of a word that no one else will. Five prompts a day, and the rarer the word, the higher it ranks.",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#30 dsh-purge: Dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules…",
+    "url": "https://dailylaunch.org/p/dsh-purge",
+    "summary": "Dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules…",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#31 Karimmaassen: Slide rows and columns, line up colors and clear the board. Cubicles, a puzzle game by Karim Maassen.",
+    "url": "https://dailylaunch.org/p/karimmaassen",
+    "summary": "Slide rows and columns, line up colors and clear the board. Cubicles, a puzzle game by Karim Maassen.",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  },
+  {
+    "title": "#38 Elda: Erlang with a simpler syntax and a live-reloading shell",
+    "url": "https://dailylaunch.org/p/elda",
+    "summary": "Erlang with a simpler syntax and a live-reloading shell",
+    "date": "2026-12-24T09:00:00+00:00",
+    "source": "Daily Launch",
+    "category": "Lançamentos e tecnologia",
+    "day": "2026-12-24"
+  }
+]
