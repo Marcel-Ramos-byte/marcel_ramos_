@@ -1,5 +1,14 @@
 [
   {
+    "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
+    "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
+    "summary": "Just in before we break up for the holidays, Kali 2026.4 is here to close out the year. It’s mostly package updates this time, but there are still a few new things to unwrap! The summary of the changelog since the 2026.3 release from October is: Security Updates - Keeping your Kali protected GNOME 51 - Plus the top panel has a new look! New Kernel ",
+    "date": "2026-12-24T00:00:00+00:00",
+    "source": "Kali Linux",
+    "category": "Ferramentas de pentest",
+    "day": "2026-12-23"
+  },
+  {
     "title": "It’s 10 p.m. Do you know what your crypto is doing?",
     "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
     "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-post-quantum cryptography and bu",
